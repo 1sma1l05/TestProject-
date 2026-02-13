@@ -1,0 +1,26 @@
+.breadcrumbs {
+    padding: 40px 0 32px;
+
+    &__container {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+
+        p {
+            color: #737373;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 16px;
+        }
+
+        >:nth-child(2),
+        >:nth-child(4),
+        >:nth-child(6) {
+            cursor: pointer;
+        }
+
+        >:nth-child(6) {
+            color: #FAFAFA;
+        }
+    }
+}

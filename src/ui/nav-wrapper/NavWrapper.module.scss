@@ -1,0 +1,33 @@
+.nav-wrapper {
+    &__items {
+        display: flex;
+        background-color: #262626;
+        border-radius: 100px;
+        padding: 4px;
+        gap: 4px;
+    }
+
+    &__item {
+        color: #A3A3A3;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 10px 23.5px;
+        cursor: pointer;
+        border-radius: 100px;
+        text-decoration: none;
+        transition: 0.15s;
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+
+        &:hover {
+            color: #FAFAFA;
+            background-color: #404040;
+        }
+
+        &--active {
+            color: #FAFAFA;
+            background-color: #404040;
+        }
+    }
+}

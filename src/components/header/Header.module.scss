@@ -1,0 +1,82 @@
+.header {
+    height: 84px;
+    display: flex;
+    align-items: center;
+    background-color: #171717;
+    border-bottom: 2px solid #262626;
+
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__nav-items {
+        display: flex;
+        background-color: #262626;
+        border-radius: 100px;
+        padding: 4px;
+        gap: 4px;
+    }
+
+    &__nav-item {
+        color: #A3A3A3;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 10px 23.5px;
+        cursor: pointer;
+        border-radius: 100px;
+        text-decoration: none;
+        transition: 0.15s;
+
+        &:hover {
+            color: #FAFAFA;
+            background-color: #404040;
+        }
+
+        &--active {
+            color: #FAFAFA;
+            background-color: #404040;
+        }
+    }
+
+    &__right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    &__icon-heart,
+    &__icon-message,
+    &__icon-profile {
+        cursor: pointer;
+        transition: 0.15s;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    &__line {
+        width: 1px;
+        height: 24px;
+        background-color: #E5E7EB;
+        margin: 0 29px;
+    }
+
+    &__button {
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 16px;
+        background-color: #FD4F01;
+        padding: 14px 16px;
+        border-radius: 100px;
+        cursor: pointer;
+        transition: 0.15s;
+
+        &:hover {
+            color: #000;
+        }
+    }
+}

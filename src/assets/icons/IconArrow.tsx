@@ -1,0 +1,10 @@
+import type { IconProps } from "./icon.types";
+
+export const IconArrow = ({ className }: IconProps) => {
+    return (
+        <svg className={className} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M15.25 10.75L12 14.25L8.75 10.75" stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    );
+};
+
